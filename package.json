@@ -1,0 +1,15 @@
+{
+  "name": "presupuestador-melaminas",
+  "version": "1.0.0",
+  "description": "App de presupuestos para productos de melamina",
+  "main": "app.py",
+  "scripts": {
+    "start": "gunicorn app:app",
+    "sync": "python3 sync.py"
+  },
+  "dependencies": {
+    "Flask": ">=2.0.0",
+    "openpyxl": ">=3.0.0",
+    "gunicorn": ">=20.0.0"
+  }
+}
